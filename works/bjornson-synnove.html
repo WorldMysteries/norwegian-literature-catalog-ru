@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Сюннёве Сульбаккен — Бьёрнстьерне Бьёрнсон (1832–1910) | Untold Archive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-paper: #F8F7F4;
+      --bg-surface: #FFFFFF;
+      --text-ink: #141413;
+      --text-muted: #57534E;
+      --border-hairline: #E4E0D8;
+      --accent-lapis: #1B365D;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background-color: var(--bg-paper);
+      color: var(--text-ink);
+      font-family: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container { max-width: 820px; margin: 0 auto; padding: 0 24px; }
+    .site-header {
+      border-bottom: 1px solid var(--border-hairline);
+      background: rgba(248, 247, 244, 0.94);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 0;
+    }
+    .brand, .back-link {
+      text-decoration: none;
+      color: var(--text-ink);
+    }
+    .brand {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+    }
+    .back-link {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--accent-lapis);
+    }
+    .back-link:hover { text-decoration: underline; }
+    .breadcrumbs {
+      margin: 28px 0 12px;
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+    .breadcrumbs a { color: var(--accent-lapis); text-decoration: none; }
+    .breadcrumbs a:hover { text-decoration: underline; }
+    .work-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: 6px;
+      padding: 36px;
+      margin: 16px 0 40px;
+    }
+    .kicker {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent-lapis);
+      font-weight: 600;
+      margin: 0 0 8px;
+    }
+    h1 {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 600;
+      margin: 0 0 8px;
+      line-height: 1.15;
+    }
+    .byline {
+      margin: 0 0 28px;
+      color: var(--text-muted);
+      font-size: 1rem;
+    }
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      padding: 20px 0;
+      border-top: 1px solid var(--border-hairline);
+      border-bottom: 1px solid var(--border-hairline);
+      margin-bottom: 28px;
+    }
+    .meta-label {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+    .meta-value {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .section-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent-lapis);
+      font-weight: 600;
+      margin: 0 0 10px;
+    }
+    .summary {
+      margin: 0 0 28px;
+      font-size: 1.05rem;
+      color: var(--text-muted);
+    }
+    .excerpt-box {
+      background: var(--bg-paper);
+      border-radius: 4px;
+      padding: 24px;
+      margin-bottom: 28px;
+    }
+    .excerpt {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: 1.3rem;
+      line-height: 1.65;
+      margin: 0;
+    }
+    .excerpt::first-letter {
+      font-size: 3.3rem;
+      line-height: 0.85;
+      font-weight: 600;
+      float: left;
+      margin: 4px 10px 0 0;
+      color: var(--accent-lapis);
+    }
+    .work-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.875rem;
+    }
+    .work-nav a {
+      color: var(--accent-lapis);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .work-nav a:hover { text-decoration: underline; }
+    @media (max-width: 640px) {
+      .work-card { padding: 24px; }
+      .meta-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">Untold Archive</a>
+      <a class="back-link" href="../index.html#no-romanticism">Вернуться в каталог</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="breadcrumbs" aria-label="Путь">
+      <a href="../index.html">Каталог</a> ·
+      <a href="../index.html#no-romanticism">Раздел I</a> ·
+      <span>Бьёрнсон</span>
+    </nav>
+
+    <article class="work-card">
+      <p class="kicker">Раздел I · Национальный романтизм</p>
+      <h1>Сюннёве Сульбаккен</h1>
+      <p class="byline">Бьёрнстьерне Бьёрнсон (1832–1910)</p>
+
+      <div class="meta-grid">
+        <div>
+          <div class="meta-label">Шифр хранения</div>
+          <div class="meta-value">НО-01.02</div>
+        </div>
+        <div>
+          <div class="meta-label">Год создания</div>
+          <div class="meta-value">1857</div>
+        </div>
+        <div>
+          <div class="meta-label">Жанр</div>
+          <div class="meta-value">Повесть</div>
+        </div>
+      </div>
+
+      <h2 class="section-label">Аннотация</h2>
+      <p class="summary">Идеализированная картина крестьянской жизни, история чистой любви и нравственного становления юного героя на фоне норвежской природы.</p>
+
+      <div class="excerpt-box">
+        <h2 class="section-label">Начальный фрагмент текста</h2>
+        <p class="excerpt">На хуторе Сульбаккен жила девушка по имени Сюннёве. Она была как утренний свет над горами — тихая, ясная и добрая. А рядом рос Торбьёрн, горячий и нетерпеливый.</p>
+      </div>
+
+      <div class="work-nav">
+        <div><a href="./wergeland-creation.html">← Творение, человек и Мессия</a></div>
+        <div><a href="./bjornson-arne.html">Арне →</a></div>
+      </div>
+    </article>
+  </main>
+</body>
+</html>
